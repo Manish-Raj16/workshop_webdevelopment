@@ -1,0 +1,65 @@
+ /* selectors :*/
+        .main_heading{
+            color: red;
+             font-family: 'Courier New', Courier, monospace;
+        }
+
+        body{
+            background-color: skyblue;
+            font-family:'Times New Roman', Times, serif;
+            margin: 0;
+        }
+        .container{
+            background-color: white;
+            width: 80%;
+            margin: 40px auto ;
+            padding: 40px 10px 20px 20px;
+            border-radius: 10px;
+        }
+        p{
+            color: darkorchid;
+            padding-top: 0%;
+            font-size: 20px;
+        }
+        a{
+            color: darkred;
+            text-decoration: none;
+        }
+/* header */
+        header{
+            background-color :#c0b309;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 40px ;
+
+        }
+        header> #logo{
+            color: darkred;
+            font-weight: bold;
+        }
+
+        header ul{
+            display: flex;
+            font-size: 15px;
+        }
+
+        header ul>li{
+            padding-right:20px ;
+            list-style: none;
+        }
+        header a{
+            color: white;
+            text-decoration: none;
+        }
+        header a:hover{
+            color:darkmagenta;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        header a.active{
+            color:darkred;
+        }
+
+
+
+        /* ID AND CLASS WOULD BE PERFECT WHEN MORE CLASS IS THERE OR EVEN ID. */
